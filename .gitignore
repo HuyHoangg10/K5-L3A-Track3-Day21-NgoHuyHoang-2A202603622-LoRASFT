@@ -10,3 +10,12 @@ out/
 .DS_Store
 data/custom/
 examples/free/orders.jsonl
+
+# added for submission hygiene
+*.gguf
+*.safetensors
+*.bin
+logs/
+*.log
+.env
+.env.*

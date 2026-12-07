@@ -1,21 +1,15 @@
 # LAB 21 · Nhóm
 
-> TODO(user): điền toàn bộ các ô `TODO` bên dưới (tên, MSSV, lớp, tên repo theo SUBMISSION.md). Claude không điền thông tin cá nhân.
-
-Tên nhóm: TODO · Lớp: TODO (L3A / L3B) · Repo: TODO (`K5-<L3A|L3B>-Track3-Day21-...-LoRASFT`)
+Tên nhóm: không có (bài cá nhân) · Lớp: L3A · Repo: `K5-L3A-Track3-Day21-NgoHuyHoang-2A202603622-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | TODO (trưởng nhóm) | TODO | TODO | TODO (có / chưa) |
-
-Nhóm 1 người chỉ cần dòng 1. Thêm dòng 2–3 nếu làm nhóm.
+| 1 | Ngô Huy Hoàng (trưởng nhóm, bài cá nhân) | 2A202603622 | Làm toàn bộ bài | TODO (có / chưa) |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NgoHuyHoang-2A202603622
 
-## TODO-HoVaTen-MSSV
-
-- Checkpoint đã làm: TODO (CP1 / CP2 / CP3 / CP4)
-- Đã làm gì: TODO (2–3 câu)
-- Đóng góp: TODO (%)
+- Checkpoint đã làm: CP1 (mask audit). CP2 mới có smoke run trên CPU. CP3 và CP4 đang chờ GPU (xem submission/REPORT.md, mục Trạng thái).
+- Đã làm gì: chạy 43 test, mask audit và viết nhận xét, smoke run pipeline trên CPU, viết `COLAB_HANDOFF.md`. Dùng Claude Code hỗ trợ chạy lệnh và viết nháp báo cáo.
+- Đóng góp: 100% (bài cá nhân)
