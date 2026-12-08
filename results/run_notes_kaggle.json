@@ -1,0 +1,62 @@
+{
+ "platform": "Kaggle",
+ "python": "3.13.16",
+ "events": [
+  "compare: CUDA OOM -> chạy lại với --batch 8 (mặc định 16)"
+ ],
+ "timings_min": {
+  "clone+install": 0.34,
+  "gpu-check": 0.16,
+  "pytest": 0.19,
+  "mask-audit": 0.08,
+  "train-smoke": 1.06,
+  "train-full": 12.09,
+  "compare": 33.88,
+  "export": 51.82
+ },
+ "gpu_check": [
+  "cuda True",
+  "devices 1",
+  "capability (7, 5)",
+  "name Tesla T4",
+  "torch 2.11.0+cu130"
+ ],
+ "pytest_tail": "43 passed in 8.96s",
+ "train": {
+  "batch_args": [],
+  "wall_s": 709.2,
+  "rows": 1040,
+  "final_logged_loss": {
+   "step": 130,
+   "loss": 0.0046
+  },
+  "device": {
+   "device": "cuda",
+   "precision": "fp16",
+   "note": "Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)"
+  },
+  "config": {
+   "model_id": "Qwen/Qwen3-0.6B",
+   "contracts": [
+    "tool"
+   ],
+   "r": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "target_modules": "all-linear",
+   "lr": 0.0002,
+   "epochs": 1.0,
+   "effective_batch": 8,
+   "batch_size": null,
+   "max_length": 1536,
+   "warmup_steps": 10,
+   "seed": 21,
+   "max_rows": null,
+   "out": "adapters/n21-lora",
+   "data": null,
+   "mask": "last"
+  }
+ },
+ "compare_ok": true,
+ "export_ok": true
+}
