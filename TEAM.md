@@ -1,10 +1,10 @@
-# LAB 21 · Nhóm
+﻿# LAB 21 · Nhóm
 
 Tên nhóm: không có (bài cá nhân) · Lớp: L3A · Repo: `K5-L3A-Track3-Day21-NgoHuyHoang-2A202603622-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Ngô Huy Hoàng (trưởng nhóm, bài cá nhân) | 2A202603622 | Làm toàn bộ bài | TODO (có / chưa) |
+| 1 | Ngô Huy Hoàng (trưởng nhóm, bài cá nhân) | 2A202603622 | Làm toàn bộ bài | có |
 
 # Cá nhân
 

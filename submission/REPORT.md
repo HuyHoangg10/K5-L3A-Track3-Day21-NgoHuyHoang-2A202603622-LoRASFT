@@ -2,13 +2,13 @@
 
 ## Trạng thái
 
-**Đã xong (live, Kaggle T4):** 43 test pass; mask audit kèm nhận xét; train đủ; so sánh base vs adapted (k = 3) kèm regression contract SQL; export GGUF (f16, Q8_0, Q4_K_M) kiểm tra lại trên cùng task. **Còn thiếu:** link adapter / GGUF (TODO bên dưới, người nộp tự upload).
+**Đã xong (live, Kaggle T4):** 43 test pass; mask audit kèm nhận xét; train đủ; so sánh base vs adapted (k = 3) kèm regression contract SQL; export GGUF (f16, Q8_0, Q4_K_M) kiểm tra lại trên cùng task. **Link:** adapter đã upload Drive (bên dưới); GGUF không upload vì nặng.
 Colab báo "No backend with GPU available" (hết T4) hai lần và GPU cục bộ (RTX 3050 Laptop 4 GB) không được nhận trong phiên làm việc, nên toàn bộ lần chạy chính thực hiện trên Kaggle. Trước đó có một smoke run 32 dòng trên CPU (chỉ để thử pipeline).
 
 Nhóm: Ngô Huy Hoàng (cá nhân), MSSV 2A202603622, lớp L3A · Máy: Kaggle, 1 GPU Tesla T4 được dùng (fp16, torch 2.11.0+cu130), nhãn **live (Kaggle T4)** · Adapter: `adapters/n21-lora` (không commit)
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3A-Track3-Day21-NgoHuyHoang-2A202603622-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: TODO: <link> · Công cụ AI đã dùng: Claude Code (chạy lệnh, dựng notebook Kaggle, viết nháp nhận xét mask audit và báo cáo); số liệu chỉ lấy từ `results/` và `adapters/n21-lora/train_meta.json`.
+Link adapter (LoRA, zip 37.7 MB): https://drive.google.com/file/d/1eAj1_ZtoCOJ3hs8ymR-Holze0nFyfTO-/view?usp=sharing · GGUF: không upload (file nặng, kết quả export có trong results/export.json) · Công cụ AI đã dùng: Claude Code (chạy lệnh, dựng notebook Kaggle, viết nháp nhận xét mask audit và báo cáo); số liệu chỉ lấy từ `results/` và `adapters/n21-lora/train_meta.json`.
 
 ## 1 · Mask audit
 Trên dòng A-0002 (quyết định 3/4) chỉ 37/1194 token (3,1%) mang loss: khối `<tool_call>…</tool_call><|im_end|>` cuối. System prompt, câu người dùng và mọi `<tool_response>` là context, không mang loss, vì tool result là lời của database chứ không phải quyết định của model. Mode `everything` tính loss trên 100% token. Toàn bộ tập train: 34.400 / 1.118.648 token có loss (3,08%). Chi tiết: `submission/mask_audit.md`.
